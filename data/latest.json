@@ -1,6 +1,6 @@
 {
   "marketDate": "2026-11-30",
-  "updatedAtKst": "2026-11-30 18:54 KST",
+  "updatedAtKst": "2026-11-30 18:55 KST",
   "rows": [
     {
       "id": "robotis",
@@ -9,8 +9,8 @@
       "status": "filled",
       "buyDate": "2026-11-09",
       "buyPrice": 203000,
-      "currPrice": 302000,
-      "returnPct": 48.77,
+      "currPrice": 301500,
+      "returnPct": 48.52,
       "targetSell": null,
       "articleId": 402,
       "note": "공지 #402(11/7 토) 최초 매수추천 → 직후 거래일 11/9 종가. #517(11/11)·#909(11/24)·#1012(11/26) 추가베팅 추천. 2년 중장기."
@@ -35,8 +35,8 @@
       "status": "filled",
       "buyDate": "2026-11-23",
       "buyPrice": 82500,
-      "currPrice": 111800,
-      "returnPct": 35.52,
+      "currPrice": 111900,
+      "returnPct": 35.64,
       "targetSell": 115500,
       "articleId": 878,
       "note": "공지 #878(11/23) 최초 매수추천일 종가 (#940 11/25 68,000원 재추천). #878 목표수익 +30~50%(중간값 115,500원) 명시."
@@ -191,8 +191,8 @@
       "status": "filled",
       "buyDate": "2026-11-05",
       "buyPrice": 122000,
-      "currPrice": 118500,
-      "returnPct": -2.87,
+      "currPrice": 118400,
+      "returnPct": -2.95,
       "targetSell": null,
       "articleId": 330,
       "note": "공지 #330(11/5) KB·하나은행 동시 매수추천일 종가 (#668·#981 분할매수 재추천). 2027년 시세분출 목표."
@@ -271,7 +271,7 @@
       "articleId": 1189,
       "date": "2026-11-30 14:15",
       "subject": "0197 XO 매도그냥디지네",
-      "readCount": 1443,
+      "readCount": 1444,
       "commentCount": 14,
       "url": "https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1189"
     },
