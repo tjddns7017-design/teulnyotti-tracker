@@ -1,0 +1,42 @@
+name: Daily Return Tracker Update (21:00 KST)
+
+on:
+  schedule:
+    # 매일 21:00 KST = 12:00 UTC
+    - cron: '0 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-return-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run daily return updater
+        run: python3 scripts/update.py
+
+      - name: Commit and push updated data & dashboard
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ docs/index.html README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          DATE_KST=$(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M KST')
+          git commit -m "chore: daily update ($DATE_KST)"
+          git push
