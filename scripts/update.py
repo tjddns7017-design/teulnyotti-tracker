@@ -389,7 +389,7 @@ def generate_html(payload: dict) -> str:
         <div class="filter-group">
           <button data-filter="all" class="filter-btn active">전체</button>
           <button data-filter="filled" class="filter-btn">매수 체결</button>
-          <button data-filter="pending" class="filter-btn">2차 대기</button>
+          <button data-filter="pending" class="filter-btn">가격 대기 (미체결)</button>
         </div>
         <div class="controls">
           <input id="searchInput" class="input-ctrl" placeholder="종목명·비고 검색..." />
@@ -407,9 +407,9 @@ def generate_html(payload: dict) -> str:
             <tr>
               <th>종목명</th>
               <th>매수일</th>
-              <th class="num">매수가</th>
+              <th class="num">매수가 / 목표가</th>
               <th class="num">현재가</th>
-              <th class="num">수익률</th>
+              <th class="num">수익률 / 괴리율</th>
               <th class="num">예상 매도가</th>
               <th>비고 (출처·근거)</th>
             </tr>
@@ -433,8 +433,8 @@ def generate_html(payload: dict) -> str:
       <strong style="color:var(--fg);">조사 기준 및 자동화 안내</strong>
       <ul>
         <li>매일 <strong>21:00 KST (12:00 UTC)</strong>에 GitHub Actions가 네이버 금융 일별 종가와 <a href="https://m.cafe.naver.com/ca-fe/{CAFE_URL_SLUG}" target="_blank" rel="noopener">주식챠트교육 카페</a> 최신 공지를 자동 수집하여 본 페이지와 <a href="https://github.com/tjddns7017-design/teulnyotti-tracker/blob/main/data/teulnyotti_returns.csv" target="_blank" rel="noopener">CSV 파일</a>을 갱신합니다.</li>
-        <li><strong>매수일·매수가</strong>: 공지글 최초 매수추천일(휴장일은 직후 거래일) 또는 피켓 1차 목표가 최초 도달일(2026-11-06) 종가 기준입니다.</li>
-        <li><strong>2차 대기 자동 체결</strong>: 대기 중인 종목이 장중 저가 기준으로 목표 매수가 이하에 도달하면 자동으로 체결 상태로 전환됩니다.</li>
+        <li><strong>매수일·매수가</strong>: 공지글 최초 매수추천일(휴장일은 직후 거래일) 또는 지정 매수가 최초 도달일 종가 기준입니다.</li>
+        <li><strong>가격 대기(미체결) 자동 체결</strong>: 일정 가격 이하 하락 시 매수를 추천한 대기 종목이 공지일 이후 장중 저가 기준으로 목표 매수가 이하에 도달하면 자동으로 체결 상태로 전환됩니다.</li>
         <li>본 자료는 공개 게시글 기반의 기록용 조사표이며 투자 권유가 아닙니다.</li>
       </ul>
     </footer>
@@ -527,6 +527,11 @@ def generate_html(payload: dict) -> str:
       list.sort((a, b) => {{
         if (currentSort === 'return_desc' || currentSort === 'return_asc') {{
           if (a.status !== b.status) return a.status === 'filled' ? -1 : 1;
+          if (a.status === 'pending') {{
+            const ga = calcReturn(a.currPrice, a.buyPrice) ?? -9999;
+            const gb = calcReturn(b.currPrice, b.buyPrice) ?? -9999;
+            return gb - ga;
+          }}
           const ra = calcReturn(a.buyPrice, a.currPrice) ?? -9999;
           const rb = calcReturn(b.buyPrice, b.currPrice) ?? -9999;
           return currentSort === 'return_desc' ? rb - ra : ra - rb;
@@ -553,7 +558,7 @@ def generate_html(payload: dict) -> str:
           const cls = ret > 0 ? 'pos' : ret < 0 ? 'neg' : 'flat';
           retHtml = `<span class="${{cls}}">${{fmtPct(ret)}}</span>`;
         }} else {{
-          retHtml = `<div class="muted">미체결</div><div class="muted">(${{fmtPct(gap)}})</div>`;
+          retHtml = `<div class="muted">미체결</div><div class="muted">${{fmtPct(gap)}} 하락 시</div>`;
         }}
 
         const pill = r.status === 'filled'
@@ -709,9 +714,10 @@ def generate_html(payload: dict) -> str:
 
 
 def generate_readme(payload: dict) -> str:
-    """Generate auto-updated README.md with summary table and recent notices."""
+    """Generate auto-updated README.md with separate filled and pending tables."""
     rows = payload["rows"]
     filled = [r for r in rows if r["status"] == "filled" and r["returnPct"] is not None]
+    pending = [r for r in rows if r["status"] == "pending"]
     avg_ret = sum(r["returnPct"] for r in filled) / len(filled) if filled else 0.0
     wins = sum(1 for r in filled if r["returnPct"] > 0)
     losses = sum(1 for r in filled if r["returnPct"] < 0)
@@ -728,33 +734,54 @@ def generate_readme(payload: dict) -> str:
         "",
         "## 요약 지표",
         "",
-        f"- **추적 항목**: 총 {len(rows)}건 (체결 {len(filled)}건 / 대기 {len(rows) - len(filled)}건)",
+        f"- **추적 항목**: 총 {len(rows)}건 (체결 {len(filled)}건 / 가격 대기 {len(pending)}건)",
         f"- **체결 종목 단순 평균 수익률**: **`{fmt_pct(avg_ret)}`** (상승 {wins} · 보합 {flat} · 하락 {losses})",
         "",
-        "## 수익률 조사표",
+        "## 1. 매수 체결 종목 수익률 조사표",
         "",
         "| 종목명 | 매수일 | 매수가(원) | 현재가(원) | 수익률 | 예상 매도가(원) | 비고 |",
         "| --- | :---: | ---: | ---: | ---: | ---: | --- |",
     ]
 
-    sorted_rows = sorted(
-        rows,
-        key=lambda r: (0 if r["status"] == "filled" else 1, -(r["returnPct"] if r["returnPct"] is not None else -999999)),
-    )
-    for r in sorted_rows:
-        ret_str = f"**{fmt_pct(r['returnPct'])}**" if r["status"] == "filled" else "미체결"
+    for r in sorted(filled, key=lambda x: -(x["returnPct"] if x["returnPct"] is not None else -999999)):
+        ret_str = f"**{fmt_pct(r['returnPct'])}**"
         target_str = fmt_num(r["targetSell"]) if r["targetSell"] else "-"
         note_clean = (r.get("note") or "").replace("|", "/")
         lines.append(
             f"| {r['name']} (`{r['code']}`) | {r['buyDate']} | {fmt_num(r['buyPrice'])} | {fmt_num(r['currPrice'])} | {ret_str} | {target_str} | {note_clean} |"
         )
 
+    if pending:
+        lines.extend(
+            [
+                "",
+                "## 2. 지정가 이하 하락 시 매수 대기 종목 (미체결)",
+                "",
+                "> 공지일 이후 장중 저가가 목표 매수가 이하에 도달하면 자동으로 체결 종목으로 전환됩니다.",
+                "",
+                "| 종목명 | 목표 매수가(원) | 현재가(원) | 도달까지 괴리율 | 예상 매도가(원) | 비고 |",
+                "| --- | ---: | ---: | ---: | ---: | --- |",
+            ]
+        )
+        pending_sorted = sorted(
+            pending,
+            key=lambda x: -(((x["buyPrice"] - x["currPrice"]) / x["currPrice"] * 100) if x["buyPrice"] and x["currPrice"] else -9999),
+        )
+        for r in pending_sorted:
+            gap = ((r["buyPrice"] - r["currPrice"]) / r["currPrice"] * 100) if r["buyPrice"] and r["currPrice"] else None
+            gap_str = f"{gap:+.2f}%" if gap is not None else "-"
+            target_str = fmt_num(r["targetSell"]) if r["targetSell"] else "-"
+            note_clean = (r.get("note") or "").replace("|", "/")
+            lines.append(
+                f"| {r['name']} (`{r['code']}`) | {fmt_num(r['buyPrice'])} | {fmt_num(r['currPrice'])} | {gap_str} | {target_str} | {note_clean} |"
+            )
+
     notices = payload.get("recentNotices", [])[:15]
     if notices:
         lines.extend(
             [
                 "",
-                "## 최근 카페 주요 공지 (매수·추천·목표·손절 키워드)",
+                "## 3. 최근 카페 주요 공지 (매수·추천·목표·손절 키워드)",
                 "",
                 "| 글번호 | 작성일시 (KST) | 제목 | 조회 |",
                 "| :---: | :---: | --- | ---: |",
@@ -771,7 +798,7 @@ def generate_readme(payload: dict) -> str:
             "",
             "## 새 종목 추가 방법",
             "",
-            "[`data/picks.json`](data/picks.json)에 종목명·종목코드(`6자리`)·매수일(`YYYY-MM-DD`)을 추가하면 다음 21시 자동 실행(또는 Actions 탭 `Run workflow` 수동 실행) 시 즉시 반영됩니다.",
+            "[`data/picks.json`](data/picks.json)에 종목명·종목코드(`6자리`)·매수일(`YYYY-MM-DD`, 대기 종목은 `미체결` + `targetBuyPrice`)을 추가하면 다음 21시 자동 실행(또는 Actions 탭 `Run workflow` 수동 실행) 시 즉시 반영됩니다.",
             "",
         ]
     )
@@ -797,7 +824,7 @@ def main() -> int:
             print(f"[WARN] Failed to fetch {code}: {exc}", file=sys.stderr)
             histories[code] = {}
 
-    # 2. Evaluate picks and auto-trigger pending picks if intraday low <= targetBuyPrice
+    # 2. Evaluate picks and auto-trigger pending picks if intraday low <= targetBuyPrice on/after noticeDate
     picks_modified = False
     enriched_rows: list[dict] = []
     latest_dates: list[str] = []
@@ -814,10 +841,11 @@ def main() -> int:
         status = p["status"]
         buy_date = p["buyDate"]
         target_buy = p.get("targetBuyPrice")
+        notice_key = (p.get("noticeDate") or "2026-11-01").replace("-", "")
 
         if status == "pending" and target_buy:
             for d in sorted(hist.keys()):
-                if d >= "20261101" and hist[d]["low"] <= target_buy:
+                if d >= notice_key and hist[d]["low"] <= target_buy:
                     status = "filled"
                     buy_date = fmt_date(d)
                     p["status"] = "filled"
@@ -880,22 +908,33 @@ def main() -> int:
 
     # 4. Write CSV
     csv_path = DATA_DIR / "teulnyotti_returns.csv"
-    sorted_for_csv = sorted(
-        enriched_rows,
-        key=lambda r: (0 if r["status"] == "filled" else 1, -(r["returnPct"] if r["returnPct"] is not None else -999999)),
-    )
+    def csv_sort_key(r: dict):
+        if r["status"] == "filled":
+            return (0, -(r["returnPct"] if r["returnPct"] is not None else -999999))
+        gap = ((r["buyPrice"] - r["currPrice"]) / r["currPrice"] * 100) if r["buyPrice"] and r["currPrice"] else -999999
+        return (1, -gap)
+
+    sorted_for_csv = sorted(enriched_rows, key=csv_sort_key)
     with csv_path.open("w", encoding="utf-8-sig", newline="") as f:
         writer = csv.writer(f)
-        writer.writerow(["종목명", "종목코드", "매수일", "매수가(원)", "현재가(원)", "수익률", "예상 매도가(원)", "비고(출처·근거)"])
+        writer.writerow(["종목명", "종목코드", "상태", "매수일", "매수가/목표가(원)", "현재가(원)", "수익률/괴리율", "예상 매도가(원)", "비고(출처·근거)"])
         for r in sorted_for_csv:
+            if r["status"] == "filled":
+                status_ko = "체결"
+                pct_str = fmt_pct(r["returnPct"])
+            else:
+                status_ko = "대기"
+                gap = ((r["buyPrice"] - r["currPrice"]) / r["currPrice"] * 100) if r["buyPrice"] and r["currPrice"] else None
+                pct_str = f"미체결 ({gap:+.2f}% 하락 시)" if gap is not None else "미체결"
             writer.writerow(
                 [
                     r["name"],
                     r["code"],
+                    status_ko,
                     r["buyDate"],
                     r["buyPrice"] if r["buyPrice"] is not None else "",
                     r["currPrice"] if r["currPrice"] is not None else "",
-                    fmt_pct(r["returnPct"]),
+                    pct_str,
                     r["targetSell"] if r["targetSell"] is not None else "",
                     r["note"],
                 ]
