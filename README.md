@@ -1,6 +1,6 @@
 # 여의도 주식현인 '틀뇨띠' 수익률 자동 추적기
 
-> **마지막 업데이트**: `2026-12-05 05:56 KST` | **주가 기준일**: `2026-12-04` 종가
+> **마지막 업데이트**: `2026-12-05 06:11 KST` | **주가 기준일**: `2026-12-04` 종가
 > **웹 대시보드**: https://tjddns7017-design.github.io/teulnyotti-tracker/
 > **CSV 다운로드**: [`data/teulnyotti_returns.csv`](data/teulnyotti_returns.csv) | **원본 카페**: [주식챠트교육 (`orange1dt1z`)](https://m.cafe.naver.com/ca-fe/orange1dt1z)
 
@@ -65,19 +65,19 @@
 
 | 글번호 | 작성일시 (KST) | 제목 | 조회 |
 | :---: | :---: | --- | ---: |
-| [#1389](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1389) | 2026-12-04 17:55 | 하이닉스  83만원 매수 | 2430 |
-| [#1388](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1388) | 2026-12-04 17:53 | 삼성전자 15만원매수 | 2250 |
-| [#1383](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1383) | 2026-12-04 16:17 | 삼전닉스  매수가격 1월에 공개 | 3348 |
-| [#1375](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1375) | 2026-12-04 14:16 | 코스닥 매도하세요 | 3759 |
-| [#1374](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1374) | 2026-12-04 14:16 | 코스피 매도 | 2758 |
-| [#1372](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1372) | 2026-12-04 13:38 | 광전자는  손절종목 아니고 분활매수종목 | 2515 |
-| [#1356](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1356) | 2026-12-04 11:03 | 한진칼 강력매수 | 3133 |
-| [#1355](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1355) | 2026-12-04 10:50 | 손절매는 | 2691 |
-| [#1352](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1352) | 2026-12-04 09:59 | 한진칼 우선주 매수가격에상  72000원근처 | 2263 |
-| [#1351](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1351) | 2026-12-04 09:55 | 삼성전자 매도자리 | 3739 |
+| [#1389](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1389) | 2026-12-04 17:55 | 하이닉스  83만원 매수 | 2437 |
+| [#1388](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1388) | 2026-12-04 17:53 | 삼성전자 15만원매수 | 2253 |
+| [#1383](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1383) | 2026-12-04 16:17 | 삼전닉스  매수가격 1월에 공개 | 3350 |
+| [#1375](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1375) | 2026-12-04 14:16 | 코스닥 매도하세요 | 3762 |
+| [#1374](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1374) | 2026-12-04 14:16 | 코스피 매도 | 2759 |
+| [#1372](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1372) | 2026-12-04 13:38 | 광전자는  손절종목 아니고 분활매수종목 | 2516 |
+| [#1356](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1356) | 2026-12-04 11:03 | 한진칼 강력매수 | 3135 |
+| [#1355](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1355) | 2026-12-04 10:50 | 손절매는 | 2692 |
+| [#1352](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1352) | 2026-12-04 09:59 | 한진칼 우선주 매수가격에상  72000원근처 | 2264 |
+| [#1351](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1351) | 2026-12-04 09:55 | 삼성전자 매도자리 | 3740 |
 | [#1347](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1347) | 2026-12-04 08:20 | 한진칼 우선주는  매수 | 2186 |
-| [#1334](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1334) | 2026-12-03 20:22 | 광전자 매수추천ㅡ챠트참고 | 3006 |
-| [#1328](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1328) | 2026-12-03 18:25 | 하이닉스  매도가격 참고 | 3042 |
+| [#1334](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1334) | 2026-12-03 20:22 | 광전자 매수추천ㅡ챠트참고 | 3007 |
+| [#1328](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1328) | 2026-12-03 18:25 | 하이닉스  매도가격 참고 | 3044 |
 | [#1318](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1318) | 2026-12-03 15:07 | 코스닥지수 매수 | 2962 |
 | [#1287](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1287) | 2026-12-02 20:30 | 매도신호는 | 2880 |
 
