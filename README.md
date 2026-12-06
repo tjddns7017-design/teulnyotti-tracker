@@ -1,6 +1,6 @@
 # 여의도 주식현인 '틀뇨띠' 수익률 자동 추적기
 
-> **마지막 업데이트**: `2026-12-07 05:38 KST` | **주가 기준일**: `2026-12-04` 종가
+> **마지막 업데이트**: `2026-12-07 05:54 KST` | **주가 기준일**: `2026-12-04` 종가
 > **웹 대시보드**: https://tjddns7017-design.github.io/teulnyotti-tracker/
 > **CSV 다운로드**: [`data/teulnyotti_returns.csv`](data/teulnyotti_returns.csv) | **원본 카페**: [주식챠트교육 (`orange1dt1z`)](https://m.cafe.naver.com/ca-fe/orange1dt1z)
 
@@ -65,14 +65,14 @@
 
 | 글번호 | 작성일시 (KST) | 제목 | 조회 |
 | :---: | :---: | --- | ---: |
-| [#1431](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1431) | 2026-12-06 19:09 | 미국 23시간 거래는  꼭지신호 | 2246 |
-| [#1389](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1389) | 2026-12-04 17:55 | 하이닉스  83만원 매수 | 3253 |
+| [#1431](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1431) | 2026-12-06 19:09 | 미국 23시간 거래는  꼭지신호 | 2262 |
+| [#1389](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1389) | 2026-12-04 17:55 | 하이닉스  83만원 매수 | 3254 |
 | [#1388](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1388) | 2026-12-04 17:53 | 삼성전자 15만원매수 | 2965 |
-| [#1383](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1383) | 2026-12-04 16:17 | 삼전닉스  매수가격 1월에 공개 | 3903 |
+| [#1383](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1383) | 2026-12-04 16:17 | 삼전닉스  매수가격 1월에 공개 | 3904 |
 | [#1375](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1375) | 2026-12-04 14:16 | 코스닥 매도하세요 | 4191 |
 | [#1374](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1374) | 2026-12-04 14:16 | 코스피 매도 | 3023 |
 | [#1372](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1372) | 2026-12-04 13:38 | 광전자는  손절종목 아니고 분활매수종목 | 2723 |
-| [#1356](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1356) | 2026-12-04 11:03 | 한진칼 강력매수 | 3535 |
+| [#1356](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1356) | 2026-12-04 11:03 | 한진칼 강력매수 | 3536 |
 | [#1355](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1355) | 2026-12-04 10:50 | 손절매는 | 2803 |
 | [#1352](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1352) | 2026-12-04 09:59 | 한진칼 우선주 매수가격에상  72000원근처 | 2398 |
 | [#1351](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1351) | 2026-12-04 09:55 | 삼성전자 매도자리 | 3937 |
