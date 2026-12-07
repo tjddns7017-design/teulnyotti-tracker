@@ -454,5 +454,41 @@
     "targetSell": null,
     "articleId": 307,
     "note": "공지 #307(11/4)·#623(11/15) 하이브 고점 40만 원 대비 10토막(4만 원 근처) 매수 대기 (2년 내 하락 예상)."
+  },
+  {
+    "id": "seosan-4650",
+    "name": "서산 (1차 4,650원 대기)",
+    "code": "079650",
+    "status": "pending",
+    "buyDate": "미체결",
+    "noticeDate": "2026-12-07",
+    "targetBuyPrice": 4650,
+    "targetSell": null,
+    "articleId": 1435,
+    "note": "공지 #1435(12/7) 서산 1차 분할매수가 4,650원 대기 (2027년 중장기 관심주)."
+  },
+  {
+    "id": "hanjinkal-p-70500",
+    "name": "한진칼우 (12/7 1차 7.05만 대기)",
+    "code": "18064K",
+    "status": "pending",
+    "buyDate": "미체결",
+    "noticeDate": "2026-12-07",
+    "targetBuyPrice": 70500,
+    "targetSell": 105750,
+    "articleId": 1494,
+    "note": "공지 #1494(12/7) 한진칼우 1차 70,500원 근처 강력매수추천 대기 (목표 +25~50%, +50% 매도 주문 105,750원)."
+  },
+  {
+    "id": "hanjinkal-p-59500",
+    "name": "한진칼우 (12/7 2차 5.95만 대기)",
+    "code": "18064K",
+    "status": "pending",
+    "buyDate": "미체결",
+    "noticeDate": "2026-12-07",
+    "targetBuyPrice": 59500,
+    "targetSell": 89250,
+    "articleId": 1494,
+    "note": "공지 #1494(12/7) 한진칼우 2차 59,500원 대기 (목표 +50% 기준 89,250원)."
   }
 ]
