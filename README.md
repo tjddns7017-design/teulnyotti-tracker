@@ -1,6 +1,6 @@
 # 여의도 주식현인 '틀뇨띠' 수익률 자동 추적기
 
-> **마지막 업데이트**: `2026-12-09 04:07 KST` | **주가 기준일**: `2026-12-08` 종가
+> **마지막 업데이트**: `2026-12-09 06:22 KST` | **주가 기준일**: `2026-12-08` 종가
 > **웹 대시보드**: https://tjddns7017-design.github.io/teulnyotti-tracker/
 > **CSV 다운로드**: [`data/teulnyotti_returns.csv`](data/teulnyotti_returns.csv) | **원본 카페**: [주식챠트교육 (`orange1dt1z`)](https://m.cafe.naver.com/ca-fe/orange1dt1z)
 
@@ -68,20 +68,20 @@
 
 | 글번호 | 작성일시 (KST) | 제목 | 조회 |
 | :---: | :---: | --- | ---: |
-| [#1529](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1529) | 2026-12-08 15:50 | 한진칼 우선주  추천  취소 | 2239 |
-| [#1528](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1528) | 2026-12-08 15:41 | 코스닥 매수하신분들 | 2320 |
-| [#1521](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1521) | 2026-12-08 12:54 | 코스닥매수하고 | 2789 |
-| [#1516](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1516) | 2026-12-08 11:46 | 한진칼 우선주 매수가격변동 | 1793 |
-| [#1506](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1506) | 2026-12-08 09:44 | KB금융  강력   매수추천 | 2638 |
-| [#1498](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1498) | 2026-12-08 08:23 | 하이닉스 1차매수가격 | 2655 |
-| [#1497](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1497) | 2026-12-08 08:20 | 삼성전자 1차매수가격 | 2364 |
-| [#1494](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1494) | 2026-12-07 21:03 | 한진칼 우선주 강력매수추천 | 3560 |
-| [#1461](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1461) | 2026-12-07 13:15 | 분활매수란 2가지 | 2711 |
-| [#1460](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1460) | 2026-12-07 13:00 | 메디톡스  바닥주식 | 1826 |
+| [#1529](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1529) | 2026-12-08 15:50 | 한진칼 우선주  추천  취소 | 2271 |
+| [#1528](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1528) | 2026-12-08 15:41 | 코스닥 매수하신분들 | 2344 |
+| [#1521](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1521) | 2026-12-08 12:54 | 코스닥매수하고 | 2801 |
+| [#1516](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1516) | 2026-12-08 11:46 | 한진칼 우선주 매수가격변동 | 1799 |
+| [#1506](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1506) | 2026-12-08 09:44 | KB금융  강력   매수추천 | 2645 |
+| [#1498](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1498) | 2026-12-08 08:23 | 하이닉스 1차매수가격 | 2667 |
+| [#1497](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1497) | 2026-12-08 08:20 | 삼성전자 1차매수가격 | 2374 |
+| [#1494](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1494) | 2026-12-07 21:03 | 한진칼 우선주 강력매수추천 | 3562 |
+| [#1461](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1461) | 2026-12-07 13:15 | 분활매수란 2가지 | 2712 |
+| [#1460](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1460) | 2026-12-07 13:00 | 메디톡스  바닥주식 | 1828 |
 | [#1459](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1459) | 2026-12-07 12:56 | 더본코리아  바닥주식 | 1688 |
 | [#1457](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1457) | 2026-12-07 12:54 | 온코크로스 바닥주식 | 1110 |
 | [#1433](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1433) | 2026-12-07 08:00 | 한진칼 우선주 매수 | 2308 |
-| [#1431](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1431) | 2026-12-06 19:09 | 미국 23시간 거래는  꼭지신호 | 3336 |
+| [#1431](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1431) | 2026-12-06 19:09 | 미국 23시간 거래는  꼭지신호 | 3337 |
 | [#1389](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1389) | 2026-12-04 17:55 | 하이닉스  83만원 매수 | 3377 |
 
 ## 새 종목 추가 방법
