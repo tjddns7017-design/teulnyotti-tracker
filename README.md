@@ -1,6 +1,6 @@
 # 여의도 주식현인 '틀뇨띠' 수익률 자동 추적기
 
-> **마지막 업데이트**: `2026-12-12 08:57 KST` | **주가 기준일**: `2026-12-11` 종가
+> **마지막 업데이트**: `2026-12-12 11:28 KST` | **주가 기준일**: `2026-12-11` 종가
 > **웹 대시보드**: https://tjddns7017-design.github.io/teulnyotti-tracker/
 > **CSV 다운로드**: [`data/teulnyotti_returns.csv`](data/teulnyotti_returns.csv) | **원본 카페**: [주식챠트교육 (`orange1dt1z`)](https://m.cafe.naver.com/ca-fe/orange1dt1z)
 
@@ -68,21 +68,21 @@
 
 | 글번호 | 작성일시 (KST) | 제목 | 조회 |
 | :---: | :---: | --- | ---: |
-| [#1653](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1653) | 2026-12-11 11:46 | KB손절매이유 | 2523 |
-| [#1652](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1652) | 2026-12-11 11:38 | KB금융 손절매 | 1351 |
-| [#1651](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1651) | 2026-12-11 11:34 | 공전자  5500원에 2차매수하세요 | 1485 |
-| [#1648](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1648) | 2026-12-11 11:17 | KB금융 손절매 | 1044 |
-| [#1646](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1646) | 2026-12-11 11:14 | KB금융 손절매하세요 | 964 |
-| [#1645](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1645) | 2026-12-11 11:08 | KB금융  하나금융  손절매추천 | 1189 |
-| [#1633](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1633) | 2026-12-11 08:04 | 한진칼 우선주 2차매수가격  69000원 | 1776 |
-| [#1621](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1621) | 2026-12-10 17:43 | 삼성전자 15만원 바닥아네요 | 2984 |
-| [#1611](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1611) | 2026-12-10 11:43 | 한진칼 우  매수하실분들만 | 3328 |
-| [#1592](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1592) | 2026-12-10 07:50 | 한진칼 우선주  7만원  매수추천 | 1772 |
-| [#1580](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1580) | 2026-12-09 16:09 | 한진칼 18만원 매수추천 | 1841 |
-| [#1579](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1579) | 2026-12-09 16:06 | 하이닉스 90만원 매수추천 | 2271 |
-| [#1577](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1577) | 2026-12-09 15:59 | 삼성전자 16만원 매수추천 | 2115 |
+| [#1653](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1653) | 2026-12-11 11:46 | KB손절매이유 | 2558 |
+| [#1652](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1652) | 2026-12-11 11:38 | KB금융 손절매 | 1364 |
+| [#1651](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1651) | 2026-12-11 11:34 | 공전자  5500원에 2차매수하세요 | 1507 |
+| [#1648](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1648) | 2026-12-11 11:17 | KB금융 손절매 | 1055 |
+| [#1646](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1646) | 2026-12-11 11:14 | KB금융 손절매하세요 | 973 |
+| [#1645](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1645) | 2026-12-11 11:08 | KB금융  하나금융  손절매추천 | 1199 |
+| [#1633](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1633) | 2026-12-11 08:04 | 한진칼 우선주 2차매수가격  69000원 | 1789 |
+| [#1621](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1621) | 2026-12-10 17:43 | 삼성전자 15만원 바닥아네요 | 2989 |
+| [#1611](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1611) | 2026-12-10 11:43 | 한진칼 우  매수하실분들만 | 3331 |
+| [#1592](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1592) | 2026-12-10 07:50 | 한진칼 우선주  7만원  매수추천 | 1775 |
+| [#1580](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1580) | 2026-12-09 16:09 | 한진칼 18만원 매수추천 | 1843 |
+| [#1579](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1579) | 2026-12-09 16:06 | 하이닉스 90만원 매수추천 | 2272 |
+| [#1577](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1577) | 2026-12-09 15:59 | 삼성전자 16만원 매수추천 | 2116 |
 | [#1558](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1558) | 2026-12-09 09:48 | 아이씨케티  5프로베팅 | 1523 |
-| [#1557](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1557) | 2026-12-09 09:32 | KB금융 일봉챠트  분활매수  유효 | 1669 |
+| [#1557](https://m.cafe.naver.com/ca-fe/web/cafes/31799356/articles/1557) | 2026-12-09 09:32 | KB금융 일봉챠트  분활매수  유효 | 1670 |
 
 ## 새 종목 추가 방법
 
